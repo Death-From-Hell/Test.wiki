@@ -4,7 +4,7 @@ This is main page
 
 ***
 
-
+`graphics.finishPoly(); // in case you didnt use closed paths`
 
 * aaaaaaa
 * bbbbbbb
